@@ -1,0 +1,18 @@
+{
+  "action_values": {
+    "high_vol:aggressive": -4.1507,
+    "high_vol:balanced": -10.5259,
+    "high_vol:passive": -9.8825,
+    "low_vol:aggressive": -0.5911,
+    "low_vol:balanced": -1.4754,
+    "low_vol:passive": -5.6732
+  },
+  "cancel_failure_rate": 0.006,
+  "cancel_failures": 3,
+  "fill_rate": 0.412,
+  "fills": 206,
+  "pnl_bps": -798.61,
+  "stale_quotes": 156,
+  "stale_rate": 0.312,
+  "steps": 500
+}
